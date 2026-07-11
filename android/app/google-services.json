@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "178817698675",
+    "project_id": "emedical-ad97c",
+    "storage_bucket": "emedical-ad97c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:178817698675:android:ef83c4222dd9203ecd1306",
+        "android_client_info": {
+          "package_name": "com.example.deepak_medical_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "178817698675-7r6rm40locpteord321n6j2r04j13t9t.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.deepak_medical_app",
+            "certificate_hash": "d3848c98df76775548e18c99f71f72ce977a9128"
+          }
+        },
+        {
+          "client_id": "178817698675-gv1qdft2ag68f5rjbmrk5sdd437lhv88.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4BPCPaA9X6i5DLrt0ve8zFxZrFKacUzQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "178817698675-gv1qdft2ag68f5rjbmrk5sdd437lhv88.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
